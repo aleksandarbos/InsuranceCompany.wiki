@@ -1,5 +1,3 @@
-# Welcome to the Insurance Company app wiki!
-
 ## System architecture
 Diagram of the system architecture is shown below:
 
